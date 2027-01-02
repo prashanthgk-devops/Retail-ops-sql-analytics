@@ -25,4 +25,3 @@ MySQL retail operations analytics project built on a 9,994-row Superstore datase
 - git push prompted for GitHub username and password after cloning over HTTPS — fixed by switching the remote URL to SSH with git remote set-url origin.
 
 - CSV columns like Ship Mode and Sub-Category contain spaces and hyphens — wrapped those column names in MySQL backticks so queries run directly on the imported table without renaming.
-# Retail-ops-sql-analytics
